@@ -10,3 +10,5 @@ This Streamlit app generates a **hierarchical clustered heatmap** from user-uplo
 ## How to Run
 1. Clone this repo
 2. Install dependencies:
+
+deployed link on streamlit; https://gene-expression-heatmap-clustering-n.streamlit.app/
